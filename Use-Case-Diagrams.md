@@ -1,9 +1,13 @@
-![1](https://user-images.githubusercontent.com/24251638/70762890-4579f180-1d20-11ea-829b-5ad91f0449be.jpg)
+# USE CASE 01: USUARIO
 
 ***
 
+![1](https://user-images.githubusercontent.com/24251638/70762890-4579f180-1d20-11ea-829b-5ad91f0449be.jpg)******
+
+## MINISESPECIFICACIONES
+
 | Id Nombre | CU-01 Consulta Parqueo |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -28,7 +32,7 @@
 ***
 
 | Id Nombre | CU-02 Adquirir Tarjeta  |
-|------:| -----------:|
+|------:|:------------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -51,7 +55,7 @@
 ***
 
 | Id Nombre | CU-03 Consulta Saldo de Tarjeta |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -79,7 +83,7 @@
 ***
 
 | Id Nombre | CU-04 Reportar Perdida de Tarjeta |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -108,7 +112,7 @@
 ***
 
 | Id Nombre | CU-05 Recargar Saldo |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -139,7 +143,7 @@
 ***
 
 | Id Nombre | CU-06 Reservar Espacio |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
@@ -172,12 +176,15 @@
 | Suposiciones | se supone que el usuario tiene una tarjeta en estado activo y que llegara al sitio en el tiempo estimado |
 
 ***
-***
+
+# USE CASE 02: ADMIN. EMPRESA
 
 ![2_2](https://user-images.githubusercontent.com/24251638/70768916-61d45900-1d35-11ea-9936-e7fc0bc7af22.jpg)
 
+## MINIESPECIFICACIONES
+
 | Id Nombre | CU-07 Loguin |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | AdminEmpresa |
@@ -200,7 +207,7 @@
 ***
 
 | Id Nombre | CU-08 Registro |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -224,7 +231,7 @@
 ***
 
 | Id Nombre | CU-09 Gestión Precios |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -248,7 +255,7 @@
 ***
 
 | Id Nombre | CU-10 Gestión servicios adicionales |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -272,7 +279,7 @@
 ***
 
 | Id Nombre | CU-11 Gestión descuentos y promociones |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -299,7 +306,7 @@
 ***
 
 | Id Nombre | CU-12 Alquiler espacio |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -328,7 +335,7 @@
 ***
 
 | Id Nombre | CU-13 Gestión pagos |
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
@@ -368,7 +375,7 @@
 ***
 
 | Id Nombre | CU-14 Reporte estadístico|
-|------:| -----------:|
+|------:|:-----------|
 | Creado Por | Cristian Apolo, Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Admin. Empresa |
