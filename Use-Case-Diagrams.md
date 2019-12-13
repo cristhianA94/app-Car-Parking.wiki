@@ -20,10 +20,86 @@
 | Flujos alternos | al no permitir la ubicación del dispositivos se le presentaran todas las empresas que están registradas en el sistema |
 | Prioridad | Alta |
 
+| Id Nombre | CU-02 Adquirir Tarjeta  |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |  |
+| Disparador | |
+| Precondiciones |  |
+| Postcondiciones |  |
+| Flujo normal | Adquirir Tarjeta .|
+| Flujos alternos |  |
+| Prioridad | Alta |
+
+| Id Nombre | CU-03 Consulta Saldo de Tarjeta |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |  |
+| Disparador |  |
+| Precondiciones | Estar dentro de la plataforma web de usuario |
+| Postcondiciones |  |
+| Flujo normal | Consultar  Saldo.|
+| Flujos alternos | |
+| Prioridad | Alta |
+
+
+| Id Nombre | CU-04 Reportar Perdida de Tarjeta |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |   |
+| Disparador |  |
+| Precondiciones | Estar dentro de la plataforma web de usuario |
+| Postcondiciones |  |
+| Flujo normal | Reportar Perdida.|
+| Flujos alternos | |
+
+
+| Prioridad | Alta |
+| Id Nombre | CU-05 Recargar Saldo |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |   |
+| Disparador | |
+| Precondiciones |  |
+| Postcondiciones |  |
+| Flujo normal | Recargar Saldo.|
+| Flujos alternos |  |
+| Prioridad | Alta |
+
+
+| Id Nombre | CU-06 Reservar Espacio |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |   |
+| Disparador |  |
+| Precondiciones |  |
+| Postcondiciones | |
+| Flujo normal |Reservar Espacio|
+| Flujos alternos | |
+| Prioridad | Alta |
+
+
 ![2](https://user-images.githubusercontent.com/24251638/70762891-46128800-1d20-11ea-8f96-ca9207033599.jpg)
 
-| Option | Description |
+| Id Nombre | CU-07 Loguin |
 |------:| -----------:|
-| data | path to data files to supply the data that will be passed into templates. |
-| engine | engine to be used for processing templates. Handlebars is the default. |
-| ext | extension to be used for dest files. |
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario |
+| Descripción |   |
+| Disparador |  |
+| Precondiciones |  |
+| Postcondiciones | |
+| Flujo normal |Reservar Espacio|
+| Flujos alternos | |
+| Prioridad | Alta |
