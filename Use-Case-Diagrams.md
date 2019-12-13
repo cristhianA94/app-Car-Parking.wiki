@@ -204,11 +204,19 @@
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
-| Actor Principal | Usuario |
-| Descripción |   |
-| Disparador |  |
-| Precondiciones |  |
-| Postcondiciones | |
-| Flujo normal |Reservar Espacio|
-| Flujos alternos | |
+| Actor Principal | AdminEmpresa |
+| Descripción | el administrador tendrá que logearse para poder utilizar la plataforma  |
+| Disparador |el administrador procede a loguearse con sus credenciales  |
+| Precondiciones |1,Estar registrado en la plataforma  |
+| Postcondiciones | 1.El usuario debe poder ingresar al sistema|
+| Flujo normal |Loguin Administrador|
+|  |1.al iniciar la plataforma pedirá las credenciales usuario y contraseña|
+|  |2.el administrador ingresa usuario y contraseña|
+|  |3.el usuario de clic en el botón ingresar|
+|  |4. el sistema comprueba si las credenciales son correctas|
+|  |5. el sistema permite el acceso
+| Flujos alternos | 1. Usuario o contraseña incorrecto|
+| | 2. el usuario no este registrado|
+| Excepciones | 1.El sistema genera una alerta que las credenciales son incorrectas |
 | Prioridad | Alta |
+| Suposiciones | se supone que el administrador tiene su usuario y contraseña creados correctamente|
