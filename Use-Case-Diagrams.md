@@ -255,6 +255,7 @@
 | Descripción | El administrador de la empresa podrá gestionar el manejo de los precios y tiempos del parqueadero. |
 | Disparador | El administrador de la empresa quiere asignar sus tarifas del uso del parqueadero. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. El administrador de la empresa debe estar logueado. |
 | Postcondiciones | 1. El sistema guarda las tarifas de precios del parqueadero. |
 | Flujo normal | 9.0 Asignar tarifas y tiempo. |
 | |1. El sistema presenta una opción de "Gestionar precios" y muestra un pequeño formulario solicitando el precio y la fracción de tiempo por ese precio|
@@ -278,6 +279,7 @@
 | Descripción | El administrador de la empresa podrá agregar y gestionar los servicios adicionales que pueda ofrecer el parqueadero, tales como servicio de lavado, fotocopias, comidas, bebidas... Los cuales serán cobrados adicionalmente. |
 | Disparador | El administrador de la empresa desea ofrecer más servicios adicionales además de espacios de parqueo. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. El administrador de la empresa debe estar logueado. |
 | Postcondiciones |  1. El parqueadero podrá ofrecer servicios adicionales y serán tomados en cuenta al momento del pago total de los servicios ofrecidos al usuario final. |
 | Flujo normal | 10.0 Agregar servicios adicionales. |
 | |1. El sistema presenta una opción de "Gestionar servicios adicionales" y muestra un pequeño formulario solicitando el nombre del servicio y su precio |
@@ -301,6 +303,7 @@
 | Descripción | El administrador de la empresa podrá agregar y gestionar descuentos y/o promociones por sus servicios y estos serán tomados al momento de que el usuario vaya a realizar su pago. |
 | Disparador | El administrador de la empresa desea agregar promociones y/o descuentos para sus usuarios. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. El administrador de la empresa debe estar logueado. |
 | Postcondiciones | 1. El parqueadero podrá ofrecer descuentos y promociones, los cuales serán tomados en cuenta al momento del pago total de los servicios ofrecidos al usuario final. |
 | Flujo normal | 11.0 Asignar descuentos y promociones. |
 | |1. El sistema presenta una opción de "Gestionar descuentos y promociones" y muestra un pequeño formulario solicitando si desea asignar un descuento (FA: 11.1) o agregar una promoción (FA: 11.2) |
@@ -327,8 +330,9 @@
 | Descripción | El administrador de la empresa ofrece el alquiler de un espacio libre de su parqueadero a un usuario el cual pudo o no haber reservado. |
 | Disparador | El administrador de la empresa podrá alquilar un espacio libre de su parqueadero a un usuario. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
-| | 2. Un usuario solicitó la reserva de ese espacio libre antes de 10 minutos. |
-| | 3. El parqueadero debe tener al menos un espacio libre. |
+| | 2. El administrador de la empresa debe estar logueado. |
+| | 3. Un usuario solicitó la reserva de ese espacio libre antes de 10 minutos. |
+| | 4. El parqueadero debe tener al menos un espacio libre. |
 | Postcondiciones | 1. El administrador de la empresa alquila un espacio de su parqueadero, pasando éste a un estado de "Ocupado". |
 | Flujo normal | 12.0 Alquiler espacio. |
 | | 1. El usuario llega al parqueadero solicitando un espacio libre para parquear y/o algún servicio adicional que ofreza el parqueadero (FA: 12.1) |
@@ -355,7 +359,8 @@
 | Descripción | El administrador de la empresa ofrecerá varias formas de pago (tarjetas de crédito, débito, billetera electrónica, tarjeta recargable) para comodidad de los usuarios al momento de que ellos cancelen por los servicios adquiridos del parqueadero. |
 | Disparador | El administrador de la empresa puede ofrece varias formas de pago para cobrar por sus servicios. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
-| | 2. Un usuario tuvo que haber alquilado un espacio del parqueadero. |
+| | 2. El administrador de la empresa debe estar logueado. |
+| | 3. Un usuario tuvo que haber alquilado un espacio del parqueadero. |
 | Postcondiciones | 1. El administrador de la empresa recibe el pago por sus servicios. |
 | | 2. El espacio vuelve a estar disponible en el sistema. |
 | Flujo normal | 13.0 Pago. |
@@ -383,5 +388,28 @@
 | |2. El usuario deberá hacer una recarga de saldo en su tarjeta para poder llevarse su vehículo, caso contrario se quedará retenido |
 | Prioridad | Alta |
 | Suposiciones | Se asume que el usuario cuenta con dinero para cancelar los servicios|
+
+***
+
+| Id Nombre | CU-14 Reporte estadístico|
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa podrá obtener un reporte estadístico sobre el registro de alquileres y transacciones que ha tenido en su parqueadero para poder tomar decisiones a futuro. |
+| Disparador | El administrador de la empresa desea saber cómo está yendo su negocio estadísticamente. |
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. El administrador de la empresa debe estar logueado. |
+| | 3. El parqueadero debe haber tenido varios alquileres y transacciones. |
+| Postcondiciones | El administrador de la empresa obtiene a simple vista valores de rendimiento y beneficio de su negocio. |
+| Flujo normal | 14.0 Reporte. |
+| | 1. El sistema ofrece una opción de "Reportes" |
+| | 2. El administrador de la empresa selecciona "Obtener reporte" |
+| | 3. El sistema ofrece un reporte estadístico basado en cálculos de transacciones y alquileres del parqueadero |
+| | 3. El usuario obtiene su reporte gráficamente en el sistema |
+| Flujos alternos | |
+| Excepciones | |
+| Prioridad | Alta |
+| Suposiciones | Se asume que existen varios registros del parqueadero en el sistema. |
 
 ***
