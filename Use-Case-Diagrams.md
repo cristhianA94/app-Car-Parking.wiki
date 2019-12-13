@@ -1,26 +1,6 @@
 ![1](https://user-images.githubusercontent.com/24251638/70762890-4579f180-1d20-11ea-829b-5ad91f0449be.jpg)
 
-* Plantilla
-
-| Id Nombre | CU-0x X |
-|------:| -----------:|
-| Creado Por | Cristian Apolo,Jefferson Sarango|
-| Fecha | 12/12/2019 |
-| Actor Principal | Usuario Admin. Empresa |
-| Descripción | Blabla  |
-| Disparador | Objetivo del caso de uso. |
-| Precondiciones | Que se necesita para este caso de uso |
-| Postcondiciones | Que pasa despues que termine el caso de uso |
-| Flujo normal | x.0 Descrip. |
-| |1. Paso1 (FA: 4.1).|
-| Flujos alternos | x.1 Descrip. |
-| | 1 Paso 1 (E: 4.1.E1). |
-| Excepciones | x.1 E1 Descripcion |
-| | 1. Paso 1 |
-| Prioridad | Alta Baja Media |
-| Suposiciones | Se asume que  |
-
-
+***
 
 | Id Nombre | CU-01 Consulta Parqueo |
 |------:| -----------:|
@@ -45,9 +25,7 @@
 | Prioridad | Alta |
 | Suposiciones | Se supone que los datos proporcionados por las empresas de parqueo son reales, datos como numero de plazas disponibles y estados de la plaza para aparcara(Libre/Ocupado) |
 
-
 ***
-
 
 | Id Nombre | CU-02 Adquirir Tarjeta  |
 |------:| -----------:|
@@ -70,9 +48,7 @@
 | Prioridad | Alta |
 | Suposiciones  | Se supone que el usuario debe tener su tarjeta disponible para utilizar en menos de 5 minutos |
 
-
 ***
-
 
 | Id Nombre | CU-03 Consulta Saldo de Tarjeta |
 |------:| -----------:|
@@ -99,8 +75,8 @@
 ||2.El sistema alerta que la tarjeta se encuentra inactiva|
 | Prioridad | Media |
 | Suposiciones | se supone que el usuario tiene una tarjeta en estado activo para poder visualizar su saldo |
-***
 
+***
 
 | Id Nombre | CU-04 Reportar Perdida de Tarjeta |
 |------:| -----------:|
@@ -131,7 +107,6 @@
 
 ***
 
-
 | Id Nombre | CU-05 Recargar Saldo |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
@@ -161,9 +136,7 @@
 | Prioridad | Alta |
 | Suposiciones | se supone que el usuario tiene una tarjeta en estado activo y que cuenta con dinero suficiente para realizar el pago |
 
-
 ***
-
 
 | Id Nombre | CU-06 Reservar Espacio |
 |------:| -----------:|
@@ -197,6 +170,9 @@
 ||2.El sistema alerta que no la reserva dura 10 minutos|
 | Prioridad | Alta |
 | Suposiciones | se supone que el usuario tiene una tarjeta en estado activo y que llegara al sitio en el tiempo estimado |
+
+***
+***
 
 ![2_2](https://user-images.githubusercontent.com/24251638/70768916-61d45900-1d35-11ea-9936-e7fc0bc7af22.jpg)
 
