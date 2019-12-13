@@ -9,9 +9,9 @@
 | Disparador | El usuario quiere consultar los parqueaderos más cercanos a su ubicación. |
 | Precondiciones | Estar dentro de la plataforma web de usuario |
 | Postcondiciones | El usuario podrá elegir entre distintas alternativas de locales que ofrecen el servicio de parqueaderos |
-| Flujo normal | Consultar  Parqueadero.
-debe de estar activado la ubicación del dispositivo
-El sistema presenta una opción de buscar parqueaderos disponibles 
+| Flujo normal | Consultar  Parqueadero.|
+| |debe de estar activado la ubicación del dispositivo|
+| |El sistema presenta una opción de buscar parqueaderos disponibles | 
 el sistema calcula los parqueaderos más cercanos en un rango de 5 km
 el sistema presenta los parqueaderos más cercanos
 el usuario puede visualizar cada uno de los parqueaderos 
