@@ -233,9 +233,9 @@
 | Precondiciones | |
 | Postcondiciones | 1. El parqueadero quedará registrado en el sistema |
 | Flujo normal | 8.0 Registrar parqueadero. |
-| |1. El sistema presenta una opción de "Registrar parqueadero" y muestra el formulario de registro.|
-| |2. El administrador de la empresa ingresa los datos del parqueadero (nombre, dirección, latitud, longitud, nº de espacios).|
-| |3. El sistema valida los datos ingresados (E:8.0.E1).
+| |1. El sistema presenta una opción de "Registrar parqueadero" y muestra el formulario de registro |
+| |2. El administrador de la empresa ingresa los datos del parqueadero (nombre, dirección, latitud, longitud, nº de espacios) |
+| |3. El sistema valida los datos ingresados (E:8.0.E1) |
 | Flujos alternos | |
 | Excepciones | 8.0 E1 Cuenta ya existente |
 | |1. El sistema presenta un mensaje: "Parqueadero ya existente"
@@ -257,12 +257,34 @@
 | Precondiciones | 1. El parqueadero debe estar registrado. |
 | Postcondiciones | 1. El sistema guarda las tarifas de precios del parqueadero. |
 | Flujo normal | 9.0 Asignar tarifas y tiempo. |
-| |1. El sistema presenta una opción de "Gestionar precios" y muestra un pequeño formulario solicitando el precio y la fracción de tiempo por ese precio.|
+| |1. El sistema presenta una opción de "Gestionar precios" y muestra un pequeño formulario solicitando el precio y la fracción de tiempo por ese precio|
 | |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" |
-| |2. El sistema se actualiza |
+| |3. El sistema se actualiza |
 | Flujos alternos | |
 | Excepciones | |
 | Prioridad | Media |
 | Suposiciones | Se asume que los precios que ingresen no sean excesivos  |
+
+***
+
+*-------------------------------------
+
+| Id Nombre | CU-10 Gestión servicios adicionales |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa podrá agregar y gestionar los servicios adicionales que pueda ofrecer el parqueadero, tales como servicio de lavado, fotocopias, comidas, bebidas... Los cuales serán cobrados adicionalmente. |
+| Disparador | El administrador de la empresa desea ofrecer más servicios adicionales además de espacios de parqueo. |
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| Postcondiciones |  1. El parqueadero podrá ofrecer servicios adicionales y serán tomados en cuenta al momento del pago total de los servicios. |
+| Flujo normal | 10.0 Agregar servicios adicionales. |
+| |1. El sistema presenta una opción de "Gestionar servicios adicionales" y muestra un pequeño formulario solicitando el nombre del servicio y su precio |
+| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" |
+| |3. El sistema se actualiza |
+| Flujos alternos | |
+| Excepciones | |
+| Prioridad | Media |
+| Suposiciones | Se asume que el parqueadero cumple con los servicios adicionales agregados.  |
 
 ***
