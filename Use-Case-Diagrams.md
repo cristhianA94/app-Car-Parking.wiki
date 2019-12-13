@@ -137,13 +137,29 @@
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
-| Descripción |   |
-| Disparador |  |
-| Precondiciones |  |
-| Postcondiciones | |
-| Flujo normal |Reservar Espacio|
-| Flujos alternos | |
+| Descripción | el usuario podrá recargar saldo a su tarjeta por medio de tarjeta de crédito o de débito o por medio de la billetera electrónica   |
+| Disparador | se debe recargar el saldo de la tarjeta de una manera exitosa |
+| Precondiciones | | Estar dentro de la plataforma web de usuario |
+| | 2.Ingresar id de la tarjeta|
+| | 2.Debe Tener una tarjeta activa|
+| Postcondiciones | el usuario podrá visualizar el valor de la recarga de saldo|
+| Flujo normal |Recargar Saldo|
+|  |1.El usuario selecciona el botón recargar saldo |
+|  |2.el usuario debe ingresar el id  de la tarjeta  |
+|  |3.el sistema comprueba que los datos son correctos  |
+|  |4.el sistema verifica que la tarjeta este en estado activo |
+|  |5.el usuario debe ingresar el monto a recargar |
+|  |6.el usuario selecciona la forma  de pago(tarjeta de crédito o débito, dinero electrónico)  |
+|  |7.el sistema manda a procesar el pago mediante una pasarela de pago  |
+|  |7.el usuario puede verificar el saldo de la recarga es correcto  |
+| Flujos alternos |  1.el usuario ingreso un id incorrecto|
+|  |2.la tarjeta esta inactiva  |
+|  |2.no posee dinero en la tarjeta o billetera electrónica   |
+| Excepciones | 1.El sistema genera una alerta que el id de la tarjeta no es valido que vuelva a ingresar un id |
+||2.El sistema alerta que la tarjeta se encuentra inactiva|
+||2.El sistema alerta que no posee dinero suficiente en su método de pago|
 | Prioridad | Alta |
+| Suposiciones | se supone que el usuario tiene una tarjeta en estado activo y que cuenta con dinero suficiente para realizar el pago |
 
 
 ***
