@@ -220,3 +220,26 @@
 | Excepciones | 1.El sistema genera una alerta que las credenciales son incorrectas |
 | Prioridad | Alta |
 | Suposiciones | se supone que el administrador tiene su usuario y contraseña creados correctamente|
+
+***
+
+| Id Nombre | CU-08 Registro |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | Los administradores de cada negocio de parqueadero podrán registrar su negocio en el sistema, poniéndolo a disponibilidad en un mapa que se ilustrará a los usuarios que sean conductores y requieran buscar un espacio libre para poder parquear su vehículo |
+| Disparador | El administrador de cada parqueadero podrá registrar su negocio en el sistema. |
+| Precondiciones | |
+| Postcondiciones | El parqueadero quedará registrado en el sistema |
+| Flujo normal | 8.0 Registrar parqueadero. |
+| |1. El sistema presenta una opción de "Registrar parqueadero".|
+| |2. El administrador de la empresa registra sus datos (nombre, dirección, latitud, longitud, nº de espacios).|
+| |3. El sistema valida los datos ingresados
+| Flujos alternos | |
+| Excepciones | x.1 E1 Descripcion |
+| | 1. Paso 1 |
+| Prioridad | Alta |
+| Suposiciones | Se asume que el parqueadero a registrar existe y cuenta con un nombre, latitud y longitud correctos |
+
+***
