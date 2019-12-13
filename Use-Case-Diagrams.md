@@ -60,19 +60,20 @@
 | Flujos alternos | |
 
 
-| Prioridad | Alta |
 | Id Nombre | CU-05 Recargar Saldo |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
 | Descripción |   |
-| Disparador | |
+| Disparador |  |
 | Precondiciones |  |
-| Postcondiciones |  |
-| Flujo normal | Recargar Saldo.|
-| Flujos alternos |  |
+| Postcondiciones | |
+| Flujo normal |Reservar Espacio|
+| Flujos alternos | |
 | Prioridad | Alta |
+
+
 
 
 | Id Nombre | CU-06 Reservar Espacio |
