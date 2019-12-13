@@ -82,6 +82,7 @@
 | Descripción | el usuario tendrá la opción  de consultar el saldo  disponible que tiene en su tarjeta    |
 | Disparador | el usuario puede visualizar el saldo actual de su tarjeta  |
 | Precondiciones | 1.Estar dentro de la plataforma web de usuario |
+| | 2.Ingresar id de la tarjeta|
 | | 2.Debe Tener una tarjeta activa|
 | Postcondiciones | el caso de uso termina cuando el cliente visualiza su saldo y vuelve al menú principal  |
 | Flujo normal | Consultar  Saldo.|
@@ -106,13 +107,27 @@
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
-| Descripción |   |
-| Disparador |  |
+| Descripción | el usuario tendrá la posibilidad de reportar el robo o perdida de su tarjeta para que el sistema proceda a bloquear la tarjeta |
+| Disparador | el usuario decide reportar el robo o perdida de su tarjeta  |
 | Precondiciones | Estar dentro de la plataforma web de usuario |
-| Postcondiciones |  |
+| | 2.Ingresar id de la tarjeta|
+| | 2.Debe Tener una tarjeta activa|
+| Postcondiciones | 1.La tarjeta debe ser bloqueada |
 | Flujo normal | Reportar Perdida.|
-| Flujos alternos | |
-
+|  |1.El usuario selecciona el botón de reportar tarjeta |
+|  |2.el usuario debe ingresar el id  de la tarjeta  |
+|  |3.el sistema comprueba que los datos son correctos  |
+|  |4.el sistema verifica que la tarjeta este en estado activo |
+|  |5.el sistema bloquea la tarjeta |
+|  |6.el usuario visualiza que el estado de la tarjeta pasa de activo a bloqueado  |
+|  |7.el usuario regresa a la pagina principal  |
+| Flujos alternos |  1.el usuario ingreso un id incorrecto|
+|  |2.la tarjeta esta inactiva  |
+| Excepciones | 1.El sistema genera una alerta que el id de la tarjeta no es valido que vuelva a ingresar un id |
+||2.El sistema alerta que la tarjeta se encuentra inactiva|
+||3.El sistema hace una confirmación si esta seguro de bloquear la tarjeta|
+| Prioridad | Media |
+| Suposiciones | se supone que el usuario tiene una tarjeta en estado activo  |
 
 ***
 
