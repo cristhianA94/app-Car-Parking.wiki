@@ -46,12 +46,19 @@
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
-| Descripción |  |
-| Disparador | |
-| Precondiciones |  |
-| Postcondiciones |  |
+| Descripción |El usuario podrá adquirir una tarjeta para la cual no se necesitará ningún dato personal del usuario  |
+| Disparador |El usuario quiere adquirir una tarjeta para poder aparcar . |
+| Precondiciones | Ninguna |
+| Postcondiciones | POST-01: El usuario luego de adquirir su tarjeta podrá hacer reserva y consulta de saldo actual de la tarjeta  |
 | Flujo normal | Adquirir Tarjeta .|
-| Flujos alternos |  |
+||1,El  usuario debe solicitar una tarjeta|
+||2,el usuario paga  1 dolar por activar la tarjeta |
+||3.la tarjeta se activa sin datos del usuario |
+||4.la tarjeta tiene un id único |
+||5.en el momento de la activación la tarjeta pasa a estar en estado activo |
+||6.el cliente puede utilizar la tarjeta en la plataforma|
+
+| Flujos alternos |  1.no se proceda a la activación de la tarjeta por no tener disponible el dinero el cliente  |
 | Prioridad | Alta |
 
 | Id Nombre | CU-03 Consulta Saldo de Tarjeta |
