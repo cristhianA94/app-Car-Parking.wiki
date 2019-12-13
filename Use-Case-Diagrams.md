@@ -29,8 +29,8 @@
 | Actor Principal | Usuario |
 | Descripción | El usuario podrá consultar los parqueaderos disponibles que estén más cercanos a su ubicación en donde podrá visualizar el estado del parqueadero que puede ser libre o ocupado como otros datos como  nombre de la empresa y los servicios adicionales que ofrece además del precio mínimo que cobra el parqueadero ya sea por horas o por fracción  y la dirección exacta del lugar donde está ubicado  |
 | Disparador | El usuario quiere consultar los parqueaderos más cercanos a su ubicación. |
-| Precondiciones | Estar dentro de la plataforma web de usuario |
-| Postcondiciones | El usuario podrá elegir entre distintas alternativas de locales que ofrecen el servicio de parqueaderos |
+| Precondiciones | 1.Estar dentro de la plataforma web de usuario |
+| Postcondiciones |1. El usuario podrá elegir entre distintas alternativas de locales que ofrecen el servicio de parqueaderos |
 | Flujo normal | Consultar  Parqueadero|
 ||1.debe de estar activado la ubicación del dispositivo|
 ||2.El usuario visualizará en el mapa su ubicación|
@@ -83,8 +83,8 @@
 | Disparador | el usuario puede visualizar el saldo actual de su tarjeta  |
 | Precondiciones | 1.Estar dentro de la plataforma web de usuario |
 | | 2.Ingresar id de la tarjeta|
-| | 2.Debe Tener una tarjeta activa|
-| Postcondiciones | el caso de uso termina cuando el cliente visualiza su saldo y vuelve al menú principal  |
+| | 3.Debe Tener una tarjeta activa|
+| Postcondiciones | 1.el caso de uso termina cuando el cliente visualiza su saldo y vuelve al menú principal  |
 | Flujo normal | Consultar  Saldo.|
 |  |1.El usuario selecciona el botón consultar saldo de tarjeta |
 |  |2.el usuario debe ingresar el id  de la tarjeta  |
@@ -109,9 +109,9 @@
 | Actor Principal | Usuario |
 | Descripción | el usuario tendrá la posibilidad de reportar el robo o perdida de su tarjeta para que el sistema proceda a bloquear la tarjeta |
 | Disparador | el usuario decide reportar el robo o perdida de su tarjeta  |
-| Precondiciones | Estar dentro de la plataforma web de usuario |
+| Precondiciones | 1.Estar dentro de la plataforma web de usuario |
 | | 2.Ingresar id de la tarjeta|
-| | 2.Debe Tener una tarjeta activa|
+| | 3..Debe Tener una tarjeta activa|
 | Postcondiciones | 1.La tarjeta debe ser bloqueada |
 | Flujo normal | Reportar Perdida.|
 |  |1.El usuario selecciona el botón de reportar tarjeta |
@@ -139,10 +139,10 @@
 | Actor Principal | Usuario |
 | Descripción | el usuario podrá recargar saldo a su tarjeta por medio de tarjeta de crédito o de débito o por medio de la billetera electrónica   |
 | Disparador | se debe recargar el saldo de la tarjeta de una manera exitosa |
-| Precondiciones | | Estar dentro de la plataforma web de usuario |
+| Precondiciones | | 1.Estar dentro de la plataforma web de usuario |
 | | 2.Ingresar id de la tarjeta|
-| | 2.Debe Tener una tarjeta activa|
-| Postcondiciones | el usuario podrá visualizar el valor de la recarga de saldo|
+| | 3.Debe Tener una tarjeta activa|
+| Postcondiciones | 1.el usuario podrá visualizar el valor de la recarga de saldo|
 | Flujo normal |Recargar Saldo|
 |  |1.El usuario selecciona el botón recargar saldo |
 |  |2.el usuario debe ingresar el id  de la tarjeta  |
@@ -170,13 +170,33 @@
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
-| Descripción |   |
-| Disparador |  |
-| Precondiciones |  |
-| Postcondiciones | |
+| Descripción | el usuario aparte de visualizar el estado de los parqueaderos podrá realizar una reserva que tendrá una duración de 10 minutos tiempo en el que puede llegar a las instalaciones del parqueadero  |
+| Disparador | el usuario realiza una reserva al parqueadero que el considera conveniente de acuerdo a su ubicación  |
+| Precondiciones | 1. Estar dentro de la plataforma web de usuario |
+| | 2.Ingresar id de la tarjeta|
+| | 3.Debe Tener una tarjeta activa|
+| Postcondiciones | 1. el usuario realiza la reserva para luego poder alquilar el parqueadero|
 | Flujo normal |Reservar Espacio|
-| Flujos alternos | |
+|  |1.El usuario selecciona el botón realizar reserva |
+|  |2.el usuario debe ingresar el id  de la tarjeta  |
+|  |3.el sistema comprueba que los datos son correctos  |
+|  |4.el sistema verifica que la tarjeta este en estado activo |
+|  |5.El usuario visualizará en el mapa su ubicación|
+|  |6.El sistema presenta una opción de buscar parqueaderos disponibles |
+|  |7.el sistema calcula los parqueaderos más cercanos en un rango de 5 km|
+|  |8.el sistema presenta los parqueaderos más cercanos|
+|  |9.el usuario puede visualizar cada uno de los parqueaderos|
+|  |10.al elegir un parqueadero se le presenta dirección,nombre dela empresa, espacios disponibles(ocupado,libre),servicios  adicionales,valores mínimos(hora,fracción)|
+|  |11.el usuario solo realiza una reserva|
+|  |12.el sistema calcula el tiempo que dura la reserva sea de 10 minutos|
+| Flujos alternos |  1.el usuario ingreso un id incorrecto|
+|  |2.la tarjeta esta inactiva  |
+|  |2.el usuario tarde mas de 10 minutos por lo cual la reserva se cancelo automáticamente   |
+| Excepciones | 1.El sistema genera una alerta que el id de la tarjeta no es valido que vuelva a ingresar un id |
+||2.El sistema alerta que la tarjeta se encuentra inactiva|
+||2.El sistema alerta que no la reserva dura 10 minutos|
 | Prioridad | Alta |
+| Suposiciones | se supone que el usuario tiene una tarjeta en estado activo y que llegara al sitio en el tiempo estimado |
 
 ![2_2](https://user-images.githubusercontent.com/24251638/70768916-61d45900-1d35-11ea-9936-e7fc0bc7af22.jpg)
 
