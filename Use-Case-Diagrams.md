@@ -21,6 +21,7 @@
 | Suposiciones | Se asume que  |
 
 
+
 | Id Nombre | CU-01 Consulta Parqueo |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
@@ -76,15 +77,22 @@
 | Creado Por | Cristian Apolo,Jefferson Sarango|
 | Fecha | 12/12/2019 |
 | Actor Principal | Usuario |
-| Descripción |  |
-| Disparador |  |
-| Precondiciones | Estar dentro de la plataforma web de usuario |
-| Postcondiciones |  |
+| Descripción | el usuario tendrá la opción  de consultar el saldo  disponible que tiene en su tarjeta    |
+| Disparador | el usuario puede visualizar el saldo actual de su tarjeta  |
+| Precondiciones | 1.Estar dentro de la plataforma web de usuario |
+| | 2.Debe Tener una tarjeta activa|
+| Postcondiciones | el caso de uso termina cuando el cliente visualiza su saldo y vuelve al menú principal  |
 | Flujo normal | Consultar  Saldo.|
-| Flujos alternos | |
+|  |1.El usuario selecciona el botón consultar saldo de tarjeta |
+|  |2.el usuario debe ingresar el id  de la tarjeta  |
+|  |3.el sistema comprueba que los datos son correctos  |
+|  |4.el sistema verifica que la tarjeta este en estado activo |
+|  |5.el sistema hace una consulta a la base de datos de tarjetas y presenta los datos |
+|  |6.el usuario visualiza el saldo disponible  |
+|  |7.el usuario regresa a la pagina principal  |
+| Flujos alternos | 1.el usuario ingreso un id incorrecto|
+|  |2.la tarjeta esta inactiva  |
 | Prioridad | Alta |
-
-
 ***
 
 
