@@ -314,7 +314,30 @@
 | | 2. El administrador de la empresa ingresa los datos requeridos y procede a "Guardar".
 | | 3. El sistema se actualiza |
 | Excepciones | |
-| Prioridad | Baja |
+| Prioridad | Media |
 | Suposiciones | Se asume que el parqueadero cumplirá con el descuento o promoción ofertado. |
+
+***
+
+| Id Nombre | CU-12 Alquiler espacio |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa ofrece el alquiler de un espacio libre de su parqueadero a un usuario el cual pudo o no haber reservado. |
+| Disparador | El administrador de la empresa podrá alquilar un espacio libre de su parqueadero a un usuario. |
+| Precondiciones | 1. Un usuario solicitó la reserva de ese espacio libre antes de 10 minutos. |
+| | 2. El parqueadero debe tener al menos un espacio libre.|
+| Postcondiciones | 1. El administrador de la empresa alquila un espacio de su parqueadero, pasando éste a un estado de "Ocupado". |
+| Flujo normal | 12.0 Alquiler espacio. |
+| | 1. El usuario llega al parqueadero solicitando un espacio libre para parquear |
+| | 2. El sistema lista los espacios disponibles | |
+| | 3. El administrador de la empresa asigna un espacio libre del parqueadero al usuario, cambiando el estado del espacio a un estado "Ocupado" |
+| | 4. El sistema empieza a cronometrar el tiempo de inicio del servicio |
+| | 5. El sistema actualiza el número de espacios disponibles que dispone ese parqueadero en el mapa |
+| Flujos alternos | |
+| Excepciones | |
+| Prioridad | Alta |
+| Suposiciones | Se asume que el parqueadero cuenta con espacios disponibles. |
 
 ***
