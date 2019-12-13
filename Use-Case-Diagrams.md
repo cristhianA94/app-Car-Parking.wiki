@@ -258,16 +258,17 @@
 | Postcondiciones | 1. El sistema guarda las tarifas de precios del parqueadero. |
 | Flujo normal | 9.0 Asignar tarifas y tiempo. |
 | |1. El sistema presenta una opción de "Gestionar precios" y muestra un pequeño formulario solicitando el precio y la fracción de tiempo por ese precio|
-| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" |
+| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" o "Editar" (FA: 9.1)|
 | |3. El sistema se actualiza |
-| Flujos alternos | |
+| Flujos alternos | 9.1 Editar precios y tiempo |
+| | 1. El sistema muestra los datos ya registrados del servicio y permite que el usuario los edite |
+| | 2. El administrador de la empresa ingresa los nuevos datos y procede a "Guardar" |
+| | 3. El sistema se actualiza |
 | Excepciones | |
 | Prioridad | Media |
 | Suposiciones | Se asume que los precios que ingresen no sean excesivos  |
 
 ***
-
-*-------------------------------------
 
 | Id Nombre | CU-10 Gestión servicios adicionales |
 |------:| -----------:|
@@ -277,14 +278,43 @@
 | Descripción | El administrador de la empresa podrá agregar y gestionar los servicios adicionales que pueda ofrecer el parqueadero, tales como servicio de lavado, fotocopias, comidas, bebidas... Los cuales serán cobrados adicionalmente. |
 | Disparador | El administrador de la empresa desea ofrecer más servicios adicionales además de espacios de parqueo. |
 | Precondiciones | 1. El parqueadero debe estar registrado. |
-| Postcondiciones |  1. El parqueadero podrá ofrecer servicios adicionales y serán tomados en cuenta al momento del pago total de los servicios. |
+| Postcondiciones |  1. El parqueadero podrá ofrecer servicios adicionales y serán tomados en cuenta al momento del pago total de los servicios ofrecidos al usuario final. |
 | Flujo normal | 10.0 Agregar servicios adicionales. |
 | |1. El sistema presenta una opción de "Gestionar servicios adicionales" y muestra un pequeño formulario solicitando el nombre del servicio y su precio |
-| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" |
+| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" o "Editar" (FA: 10.1) |
 | |3. El sistema se actualiza |
-| Flujos alternos | |
+| Flujos alternos | 10.1 Editar servicios adicionales |
+| | 1. El sistema muestra los datos ya registrados del servicio y permite que el usuario los edite |
+| | 2. El administrador de la empresa ingresa los nuevos datos y procede a "Guardar" |
+| | 3. El sistema se actualiza |
 | Excepciones | |
 | Prioridad | Media |
 | Suposiciones | Se asume que el parqueadero cumple con los servicios adicionales agregados.  |
+
+***
+
+| Id Nombre | CU-11 Gestión descuentos y promociones |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa podrá agregar y gestionar descuentos y/o promociones por sus servicios y estos serán tomados al momento de que el usuario vaya a realizar su pago. |
+| Disparador | El administrador de la empresa desea agregar promociones y/o descuentos para sus usuarios. |
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| Postcondiciones | 1. El parqueadero podrá ofrecer descuentos y promociones, los cuales serán tomados en cuenta al momento del pago total de los servicios ofrecidos al usuario final. |
+| Flujo normal | 11.0 Asignar descuentos y promociones. |
+| |1. El sistema presenta una opción de "Gestionar descuentos y promociones" y muestra un pequeño formulario solicitando si desea asignar un descuento (FA: 11.1) o agregar una promoción (FA: 11.2) |
+| |2. El administrador de la empresa ingresa los datos requeridos |
+| Flujos alternos | 11.1 Asignar descuentos. |
+| | 1. El sistema solicita al administrador de la empresa que ingrese el porcentaje o valor de descuento que va a ofrecer a su/s cliente/s |
+| | 2. El administrador de la empresa ingresa los datos requeridos y procede a "Guardar".
+| | 3. El sistema se actualiza |
+| | 11.2 Agregar promoción.|
+| | 1. El sistema solicita al administrador de la empresa que ingrese la promoción que va a ofrecer a su/s cliente/s |
+| | 2. El administrador de la empresa ingresa los datos requeridos y procede a "Guardar".
+| | 3. El sistema se actualiza |
+| Excepciones | |
+| Prioridad | Baja |
+| Suposiciones | Se asume que el parqueadero cumplirá con el descuento o promoción ofertado. |
 
 ***
