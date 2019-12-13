@@ -235,10 +235,13 @@
 | Flujo normal | 8.0 Registrar parqueadero. |
 | |1. El sistema presenta una opción de "Registrar parqueadero".|
 | |2. El administrador de la empresa registra sus datos (nombre, dirección, latitud, longitud, nº de espacios).|
-| |3. El sistema valida los datos ingresados
+| |3. El sistema valida los datos ingresados (E:8.0.E1).
 | Flujos alternos | |
-| Excepciones | x.1 E1 Descripcion |
-| | 1. Paso 1 |
+| Excepciones | 8.0 E1 Cuenta ya existente |
+| |1. El sistema presenta un mensaje: "Parqueadero ya existente"
+| |2. El sistema solicita editar los datos (3a) o salir (4a)
+| |3a. El administrador de la empresa edita los datos
+| |4a. El administrador de la empresa cancela el registro
 | Prioridad | Alta |
 | Suposiciones | Se asume que el parqueadero a registrar existe y cuenta con un nombre, latitud y longitud correctos |
 
