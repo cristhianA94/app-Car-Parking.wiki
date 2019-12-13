@@ -326,18 +326,62 @@
 | Actor Principal | Admin. Empresa |
 | Descripción | El administrador de la empresa ofrece el alquiler de un espacio libre de su parqueadero a un usuario el cual pudo o no haber reservado. |
 | Disparador | El administrador de la empresa podrá alquilar un espacio libre de su parqueadero a un usuario. |
-| Precondiciones | 1. Un usuario solicitó la reserva de ese espacio libre antes de 10 minutos. |
-| | 2. El parqueadero debe tener al menos un espacio libre.|
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. Un usuario solicitó la reserva de ese espacio libre antes de 10 minutos. |
+| | 3. El parqueadero debe tener al menos un espacio libre. |
 | Postcondiciones | 1. El administrador de la empresa alquila un espacio de su parqueadero, pasando éste a un estado de "Ocupado". |
 | Flujo normal | 12.0 Alquiler espacio. |
-| | 1. El usuario llega al parqueadero solicitando un espacio libre para parquear |
+| | 1. El usuario llega al parqueadero solicitando un espacio libre para parquear y/o algún servicio adicional que ofreza el parqueadero (FA: 12.1) |
 | | 2. El sistema lista los espacios disponibles | |
 | | 3. El administrador de la empresa asigna un espacio libre del parqueadero al usuario, cambiando el estado del espacio a un estado "Ocupado" |
 | | 4. El sistema empieza a cronometrar el tiempo de inicio del servicio |
 | | 5. El sistema actualiza el número de espacios disponibles que dispone ese parqueadero en el mapa |
-| Flujos alternos | |
+| Flujos alternos | 12.1 Servicios adicionales. |
+| | 1. El administrador de la empresa comunica al usuario de los servicios adicionales que ofrece. |
+| | 2. El usuario puede solicitar el servicio adicional (3a) o no (4a) |
+| | 3a. El administrador de la empresa ingresa al sistema el servicio adicional solicitado por el usuario |
+| | 4a. El usuario abandona el parqueadero |
 | Excepciones | |
 | Prioridad | Alta |
-| Suposiciones | Se asume que el parqueadero cuenta con espacios disponibles. |
+| Suposiciones | Se asume que el parqueadero cuenta con espacios disponibles y cumple con los servicios adicionales propuestos. |
+
+***
+
+| Id Nombre | CU-13 Gestión pagos |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa ofrecerá varias formas de pago (tarjetas de crédito, débito, billetera electrónica, tarjeta recargable) para comodidad de los usuarios al momento de que ellos cancelen por los servicios adquiridos del parqueadero. |
+| Disparador | El administrador de la empresa puede ofrece varias formas de pago para cobrar por sus servicios. |
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| | 2. Un usuario tuvo que haber alquilado un espacio del parqueadero. |
+| Postcondiciones | 1. El administrador de la empresa recibe el pago por sus servicios. |
+| | 2. El espacio vuelve a estar disponible en el sistema. |
+| Flujo normal | 13.0 Pago. |
+| | 1. El usuario ya regresó de sus gestiones y solicita el cobro de los servicios consumidos |
+| | 2. El sistema calcula el valor a pagar tomando en cuenta los servicios adicionales, descuentos o promociones |
+| | 2. El administrador de la empresa ofrece al usuario varios métodos de pago: pago con tarjeta de crédito/débito (FA: 13.1), pago en efectivo (FA: 13.2) o pago con tarjeta recargable (FA: 13.3) |
+| | 3. El sistema registra la transacción generada |
+| Flujos alternos | 13.1 Pago con tarjeta de crédito/débito. |
+| | 1. El sistema solicita los datos de la tarjeta de crédito o débito del usuario |
+| | 2. El usuario ingresa los datos de su tarjeta (E:13.1.E1) |
+| | 3. El sistema registra la transacción |
+| | 13.2 Pago en efectivo.|
+| | 1.El usuario cancela el valor en efectivo |
+| | 2. El sistema registra la transacción |
+| | 13.3 Pago con tarjeta recargable.|
+| | 1. El administrador de la empresa solicita la tarjeta recargable del usuario |
+| | 2. El sistema valida si el saldo de la tarjeta es válido (E:13.3.E2) |
+| | 3. El valor se descuenta del saldo de la tarjeta |
+| | 4. El sistema registra la transacción |
+| Excepciones | 13.1 E1 Saldo insuficiente |
+| |1. El sistema presenta un mensaje: "Saldo insuficiente, error en su tarjeta"
+| |2. El usuario debe ofrecer una tarjeta válida para poder llevarse su vehículo, caso contrario se quedará retenido |
+| | 13.3 E2 Saldo insuficiente |
+| |1. El sistema presenta un mensaje: "Saldo insuficiente, necesita hacer una recarga de saldo en su tarjeta"
+| |2. El usuario deberá hacer una recarga de saldo en su tarjeta para poder llevarse su vehículo, caso contrario se quedará retenido |
+| Prioridad | Alta |
+| Suposiciones | Se asume que el usuario cuenta con dinero para cancelar los servicios|
 
 ***
