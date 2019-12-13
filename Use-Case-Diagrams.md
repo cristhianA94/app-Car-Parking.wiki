@@ -43,6 +43,11 @@
 | Excepciones | 1.El sistema alertara al usuario para que active su ubicación |
 | Prioridad | Alta |
 | Suposiciones | Se supone que los datos proporcionados por las empresas de parqueo son reales, datos como numero de plazas disponibles y estados de la plaza para aparcara(Libre/Ocupado) |
+
+
+***
+
+
 | Id Nombre | CU-02 Adquirir Tarjeta  |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
@@ -63,6 +68,10 @@
 | Flujos alternos |  1.no se proceda a la activación de la tarjeta por no tener disponible el dinero el cliente  |
 | Prioridad | Alta |
 
+
+***
+
+
 | Id Nombre | CU-03 Consulta Saldo de Tarjeta |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
@@ -77,6 +86,9 @@
 | Prioridad | Alta |
 
 
+***
+
+
 | Id Nombre | CU-04 Reportar Perdida de Tarjeta |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
@@ -88,6 +100,9 @@
 | Postcondiciones |  |
 | Flujo normal | Reportar Perdida.|
 | Flujos alternos | |
+
+
+***
 
 
 | Id Nombre | CU-05 Recargar Saldo |
@@ -104,6 +119,7 @@
 | Prioridad | Alta |
 
 
+***
 
 
 | Id Nombre | CU-06 Reservar Espacio |
