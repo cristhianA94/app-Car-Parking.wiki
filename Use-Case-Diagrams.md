@@ -39,7 +39,7 @@
 ||5.el usuario puede visualizar cada uno de los parqueaderos|
 ||6.al elegir un parqueadero se le presenta dirección,nombre dela empresa, espacios disponibles(ocupado,libre),servicios  adicionales,valores mínimos(hora,fracción)|
 ||7.el usuario solo podrá visualizar|
-| Flujos alternos | al no permitir la ubicación del dispositivos se le presentaran todas las empresas que están registradas en el sistema |
+| Flujos alternos | 1.al no permitir la ubicación del dispositivos se le presentaran todas las empresas que están registradas en el sistema |
 | Excepciones | 1.El sistema alertara al usuario para que active su ubicación |
 | Prioridad | Alta |
 | Suposiciones | Se supone que los datos proporcionados por las empresas de parqueo son reales, datos como numero de plazas disponibles y estados de la plaza para aparcara(Libre/Ocupado) |
@@ -58,13 +58,12 @@
 | Precondiciones | Ninguna |
 | Postcondiciones | POST-01: El usuario luego de adquirir su tarjeta podrá hacer reserva y consulta de saldo actual de la tarjeta  |
 | Flujo normal | Adquirir Tarjeta .|
-||1,El  usuario debe solicitar una tarjeta|
-||2,el usuario paga  1 dolar por activar la tarjeta |
+||1.El  usuario debe solicitar una tarjeta|
+||2.el usuario paga  1 dolar por activar la tarjeta |
 ||3.la tarjeta se activa sin datos del usuario |
 ||4.la tarjeta tiene un id único |
 ||5.en el momento de la activación la tarjeta pasa a estar en estado activo |
 ||6.el cliente puede utilizar la tarjeta en la plataforma|
-
 | Flujos alternos |  1.no se proceda a la activación de la tarjeta por no tener disponible el dinero el cliente  |
 | Prioridad | Alta |
 
