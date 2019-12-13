@@ -231,10 +231,10 @@
 | Descripción | Los administradores de cada negocio de parqueadero podrán registrar su negocio en el sistema, poniéndolo a disponibilidad en un mapa que se ilustrará a los usuarios que sean conductores y requieran buscar un espacio libre para poder parquear su vehículo |
 | Disparador | El administrador de cada parqueadero podrá registrar su negocio en el sistema. |
 | Precondiciones | |
-| Postcondiciones | El parqueadero quedará registrado en el sistema |
+| Postcondiciones | 1. El parqueadero quedará registrado en el sistema |
 | Flujo normal | 8.0 Registrar parqueadero. |
-| |1. El sistema presenta una opción de "Registrar parqueadero".|
-| |2. El administrador de la empresa registra sus datos (nombre, dirección, latitud, longitud, nº de espacios).|
+| |1. El sistema presenta una opción de "Registrar parqueadero" y muestra el formulario de registro.|
+| |2. El administrador de la empresa ingresa los datos del parqueadero (nombre, dirección, latitud, longitud, nº de espacios).|
 | |3. El sistema valida los datos ingresados (E:8.0.E1).
 | Flujos alternos | |
 | Excepciones | 8.0 E1 Cuenta ya existente |
@@ -244,5 +244,25 @@
 | |4a. El administrador de la empresa cancela el registro
 | Prioridad | Alta |
 | Suposiciones | Se asume que el parqueadero a registrar existe y cuenta con un nombre, latitud y longitud correctos |
+
+***
+
+| Id Nombre | CU-09 Gestión Precios |
+|------:| -----------:|
+| Creado Por | Cristian Apolo, Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Admin. Empresa |
+| Descripción | El administrador de la empresa podrá gestionar el manejo de los precios y tiempos del parqueadero. |
+| Disparador | El administrador de la empresa quiere asignar sus tarifas del uso del parqueadero. |
+| Precondiciones | 1. El parqueadero debe estar registrado. |
+| Postcondiciones | 1. El sistema guarda las tarifas de precios del parqueadero. |
+| Flujo normal | 9.0 Asignar tarifas y tiempo. |
+| |1. El sistema presenta una opción de "Gestionar precios" y muestra un pequeño formulario solicitando el precio y la fracción de tiempo por ese precio.|
+| |2. El administrador del parqueadero ingresa los datos solicitados y procede a "Guardar" |
+| |2. El sistema se actualiza |
+| Flujos alternos | |
+| Excepciones | |
+| Prioridad | Media |
+| Suposiciones | Se asume que los precios que ingresen no sean excesivos  |
 
 ***
