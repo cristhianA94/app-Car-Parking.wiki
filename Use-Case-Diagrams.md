@@ -134,8 +134,7 @@
 | Flujos alternos | |
 | Prioridad | Alta |
 
-
-![2](https://user-images.githubusercontent.com/24251638/70762891-46128800-1d20-11ea-8f96-ca9207033599.jpg)
+![2_2](https://user-images.githubusercontent.com/24251638/70768916-61d45900-1d35-11ea-9936-e7fc0bc7af22.jpg)
 
 | Id Nombre | CU-07 Loguin |
 |------:| -----------:|
