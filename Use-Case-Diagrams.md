@@ -12,11 +12,11 @@
 | Flujo normal | Consultar  Parqueadero.|
 | |debe de estar activado la ubicación del dispositivo|
 | |El sistema presenta una opción de buscar parqueaderos disponibles | 
-el sistema calcula los parqueaderos más cercanos en un rango de 5 km
-el sistema presenta los parqueaderos más cercanos
-el usuario puede visualizar cada uno de los parqueaderos 
-al elegir un parqueadero se le presenta dirección,nombre dela empresa, espacios disponibles(ocupado,libre),servicios adicionales,valores mínimos(hora,fracción)
-el usuario solo podrá visualizar|
+| |el sistema calcula los parqueaderos más cercanos en un rango de 5 km|
+| |el sistema presenta los parqueaderos más cercanos|
+| |el usuario puede visualizar cada uno de los parqueaderos |
+| |al elegir un parqueadero se le presenta dirección,nombre dela empresa, espacios disponibles(ocupado,libre),servicios | || adicionales,valores mínimos(hora,fracción)|
+| |el usuario solo podrá visualizar|
 | Flujos alternos | al no permitir la ubicación del dispositivos se le presentaran todas las empresas que están registradas en el sistema |
 | Prioridad | Alta |
 
