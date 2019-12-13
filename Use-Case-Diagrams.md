@@ -66,7 +66,9 @@
 ||5.en el momento de la activación la tarjeta pasa a estar en estado activo |
 ||6.el cliente puede utilizar la tarjeta en la plataforma|
 | Flujos alternos |  1.no se proceda a la activación de la tarjeta por no tener disponible el dinero el cliente  |
+| Excepciones | 1.El sistema no pudo activar la tarjeta |
 | Prioridad | Alta |
+| Suposiciones  | Se supone que el usuario debe tener su tarjeta disponible para utilizar en menos de 5 minutos |
 
 
 ***
@@ -92,7 +94,10 @@
 |  |7.el usuario regresa a la pagina principal  |
 | Flujos alternos | 1.el usuario ingreso un id incorrecto|
 |  |2.la tarjeta esta inactiva  |
-| Prioridad | Alta |
+| Excepciones | 1.El sistema genera una alerta que el id de la tarjeta no es valido que vuelva a ingresar un id |
+||2.El sistema alerta que la tarjeta se encuentra inactiva|
+| Prioridad | Media |
+| Suposiciones | se supone que el usuario tiene una tarjeta en estado activo para poder visualizar su saldo |
 ***
 
 
