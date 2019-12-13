@@ -1,5 +1,25 @@
 ![1](https://user-images.githubusercontent.com/24251638/70762890-4579f180-1d20-11ea-829b-5ad91f0449be.jpg)
 
+* Plantilla
+| Id Nombre | CU-0x X |
+|------:| -----------:|
+| Creado Por | Cristian Apolo,Jefferson Sarango|
+| Fecha | 12/12/2019 |
+| Actor Principal | Usuario Admin. Empresa |
+| Descripción | Blabla  |
+| Disparador | Objetivo del caso de uso. |
+| Precondiciones | Que se necesita para este caso de uso |
+| Postcondiciones | Que pasa despues que termine el caso de uso |
+| Flujo normal | x.0 Descrip. |
+| |1. Paso1 (FA: 4.1).|
+| Flujos alternos | x.1 Descrip. |
+| | 1 Paso 1 (E: 4.1.E1). |
+| Excepciones | x.1 E1 Descripcion |
+| | 1. Paso 1 |
+| Prioridad | Alta Baja Media |
+| Suposiciones | Se asume que  |
+
+
 | Id Nombre | CU-01 Consulta Parqueo |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
