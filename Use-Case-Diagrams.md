@@ -1,6 +1,7 @@
 ![1](https://user-images.githubusercontent.com/24251638/70762890-4579f180-1d20-11ea-829b-5ad91f0449be.jpg)
 
 * Plantilla
+
 | Id Nombre | CU-0x X |
 |------:| -----------:|
 | Creado Por | Cristian Apolo,Jefferson Sarango|
