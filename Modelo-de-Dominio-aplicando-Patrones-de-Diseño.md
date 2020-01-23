@@ -1,1 +1,1 @@
-![Patrones de Diseño](https://user-images.githubusercontent.com/23673408/72962312-02c92180-3d82-11ea-9ad9-3b3a7a34ec10.png)
+![Patrones de Diseño (1)](https://user-images.githubusercontent.com/23673408/72963129-66544e80-3d84-11ea-9e3f-f3c0df68bab3.png)
