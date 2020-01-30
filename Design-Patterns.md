@@ -37,40 +37,18 @@ La motivación de su uso tiene relación con el hecho que la comunicación entre
 
 ***
 
-## FACADE
+## Factory Method
 
-### ¿Que es Facade?
+### ¿Que es Factory Method?
 
-Fachada es un patrón de diseño estructural que proporciona una interfaz simplificada para una biblioteca, un marco o cualquier otro conjunto complejo de clases.
+Es un patrón de diseño de creación que proporciona una interfaz para crear objetos en una superclase, pero permite que las subclases alteren el tipo de objetos que se crearán.
 
-![structure](https://user-images.githubusercontent.com/24251638/72963154-74a26a80-3d84-11ea-8825-f34459a8ecf6.png)
-
-### ¿Cuando Ocuparlo?
-
-Una fachada es una clase que proporciona una interfaz simple a un subsistema complejo que contiene muchas partes móviles. Una fachada puede proporcionar una funcionalidad limitada en comparación con trabajar directamente con el subsistema. Sin embargo, incluye solo aquellas características que realmente interesan a los clientes.
-Tener una fachada es útil cuando necesita integrar su aplicación con una biblioteca sofisticada que tiene docenas de características, pero solo necesita un poco de su funcionalidad.
-
-### Uso en el proyecto
-
-![facade](https://user-images.githubusercontent.com/24251638/72963325-fbefde00-3d84-11ea-8783-92f78e3791c9.jpg)
-
-***
-
-## STATE
-
-### ¿Que es State?
-
-State es un patrón de diseño de comportamiento que permite que un objeto altere su comportamiento cuando cambia su estado interno. Parece que el objeto cambió su clase
-
-![state](https://user-images.githubusercontent.com/24251638/72963455-5c7f1b00-3d85-11ea-812b-9918ed725834.png)
+![factory-method](https://user-images.githubusercontent.com/24251638/73457248-608cd900-4341-11ea-914f-5dfa4b79b93c.jpg)
 
 ### ¿Cuando Ocuparlo?
 
-El patrón de estado sugiere que cree nuevas clases para todos los estados posibles de un objeto y extraiga todos los comportamientos específicos del estado en estas clases.
-En lugar de implementar todos los comportamientos por sí solo, el objeto original, llamado contexto , almacena una referencia a uno de los objetos de estado que representa su estado actual y delega todo el trabajo relacionado con el estado a ese objeto.
+El patrón Método de fábrica sugiere que reemplace las llamadas de construcción de objetos directos (utilizando el newoperador) con llamadas a un método de fábrica especial . No se preocupe: los objetos aún se crean a través del newoperador, pero se llama desde el método de fábrica. Los objetos devueltos por un método de fábrica a menudo se denominan "productos".
 
 ### Uso en el proyecto
-
-![state](https://user-images.githubusercontent.com/24251638/72963326-fc887480-3d84-11ea-9df1-38d8b34a0168.jpg)
 
 
