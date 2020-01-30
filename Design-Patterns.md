@@ -49,6 +49,10 @@ Es un patrón de diseño de creación que proporciona una interfaz para crear ob
 
 El patrón Método de fábrica sugiere que reemplace las llamadas de construcción de objetos directos (utilizando el newoperador) con llamadas a un método de fábrica especial . No se preocupe: los objetos aún se crean a través del newoperador, pero se llama desde el método de fábrica. Los objetos devueltos por un método de fábrica a menudo se denominan "productos".
 
-### Uso en el proyecto
+### PROS
+
+#### Evita el acoplamiento estrecho entre el creador y los productos de hormigón.
+#### Principio de responsabilidad única . Puede mover el código de creación del producto a un lugar en el programa, lo que facilita el soporte del código.
+#### Principio abierto / cerrado . Puede introducir nuevos tipos de productos en el programa sin romper el código de cliente existente.
 
 
