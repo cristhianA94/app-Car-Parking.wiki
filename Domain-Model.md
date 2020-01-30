@@ -1,1 +1,1 @@
-![Modelo de Dominio](https://user-images.githubusercontent.com/24251638/72030581-7124c480-3257-11ea-8167-52c11854d64b.jpg)
+![Diagrama de clases](https://user-images.githubusercontent.com/24251638/73465122-e7e04980-434d-11ea-909c-71c0b6867f54.jpg)
