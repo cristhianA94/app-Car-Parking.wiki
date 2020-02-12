@@ -1,1 +1,1 @@
-![modeloDB](https://user-images.githubusercontent.com/24251638/74305490-12f37180-4d2e-11ea-8c18-c96a4c81dede.png)
+![modeloDB](https://user-images.githubusercontent.com/24251638/74305566-4afab480-4d2e-11ea-8299-242204527aab.png)
